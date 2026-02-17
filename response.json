@@ -1,0 +1,176 @@
+{
+  "status": "success",
+  "data": {
+    "stores": [
+      {
+        "id": "store_001",
+        "name": "Зоомагазин «Четыре лапы»",
+        "logo_url": "https://cdn.petrushka-green.ru/partners/4laps/logo.png",
+        "cover_url": "https://cdn.petrushka-green.ru/partners/4laps/cover.jpg",
+        "category": {
+          "id": "cat_01",
+          "name": "Зоотовары",
+          "icon_url": "https://cdn.petrushka-green.ru/icons/pet.svg"
+        },
+        "rating": 4.8,
+        "review_count": 1243,
+        "address": {
+          "full": "ул. Тверская, 15, Москва",
+          "city": "Москва",
+          "street": "Тверская",
+          "building": "15",
+          "metro": "Тверская",
+          "coordinates": {
+            "lat": 55.7648,
+            "lng": 37.6066
+          }
+        },
+        "distance": 450,
+        "work_hours": {
+          "monday": "09:00-21:00",
+          "tuesday": "09:00-21:00",
+          "wednesday": "09:00-21:00",
+          "thursday": "09:00-21:00",
+          "friday": "09:00-21:00",
+          "saturday": "10:00-20:00",
+          "sunday": "10:00-18:00"
+        },
+        "phone": "+7 (495) 123-45-67",
+        "website": "https://4laps.ru",
+        "external_link": "https://4laps.ru/?utm_source=petrushka&utm_medium=app&utm_campaign=partner",
+        "promo": {
+          "id": "promo_001",
+          "title": "Скидка 15% по промокоду ПЕТРУШКА",
+          "description": "На все товары для кошек",
+          "badge": "Скидка",
+          "expires_at": "2026-03-01T23:59:59Z"
+        },
+        "is_favorite": true,
+        "is_new": false,
+        "tags": ["зоотовары", "корма", "аксессуары"],
+        "features": ["Бесплатная доставка от 2000₽", "Зоотовары", "Ветклиника"]
+      },
+      {
+        "id": "store_002",
+        "name": "ВетАптека+",
+        "logo_url": "https://cdn.petrushka-green.ru/partners/vetapteka/logo.png",
+        "cover_url": null,
+        "category": {
+          "id": "cat_02",
+          "name": "Ветеринарная аптека",
+          "icon_url": "https://cdn.petrushka-green.ru/icons/vet.svg"
+        },
+        "rating": 4.9,
+        "review_count": 512,
+        "address": {
+          "full": "Невский пр., 50, Санкт-Петербург",
+          "city": "Санкт-Петербург",
+          "street": "Невский пр.",
+          "building": "50",
+          "metro": "Невский проспект",
+          "coordinates": {
+            "lat": 59.9343,
+            "lng": 30.3351
+          }
+        },
+        "distance": null,
+        "work_hours": {
+          "monday": "08:00-20:00",
+          "tuesday": "08:00-20:00",
+          "wednesday": "08:00-20:00",
+          "thursday": "08:00-20:00",
+          "friday": "08:00-20:00",
+          "saturday": "09:00-18:00",
+          "sunday": "10:00-16:00"
+        },
+        "phone": "+7 (812) 456-78-90",
+        "website": "https://vetaptekaplus.ru",
+        "external_link": "https://vetaptekaplus.ru/petrushka",
+        "promo": null,
+        "is_favorite": false,
+        "is_new": true,
+        "tags": ["ветеринария", "лекарства", "витамины"],
+        "features": ["Круглосуточно", "Выезд на дом"]
+      },
+      {
+        "id": "store_003",
+        "name": "Зоосад",
+        "logo_url": "https://cdn.petrushka-green.ru/partners/zoosad/logo.png",
+        "cover_url": "https://cdn.petrushka-green.ru/partners/zoosad/cover.jpg",
+        "category": {
+          "id": "cat_03",
+          "name": "Зоомагазин",
+          "icon_url": "https://cdn.petrushka-green.ru/icons/pet.svg"
+        },
+        "rating": 4.5,
+        "review_count": 876,
+        "address": {
+          "full": "пр. Ленина, 25, Екатеринбург",
+          "city": "Екатеринбург",
+          "street": "пр. Ленина",
+          "building": "25",
+          "metro": null,
+          "coordinates": {
+            "lat": 56.8389,
+            "lng": 60.6057
+          }
+        },
+        "distance": null,
+        "work_hours": {
+          "monday": "10:00-22:00",
+          "tuesday": "10:00-22:00",
+          "wednesday": "10:00-22:00",
+          "thursday": "10:00-22:00",
+          "friday": "10:00-22:00",
+          "saturday": "10:00-22:00",
+          "sunday": "10:00-22:00"
+        },
+        "phone": "+7 (343) 987-65-43",
+        "website": "https://zoosad.ru",
+        "external_link": "https://zoosad.ru/?ref=petrushka",
+        "promo": {
+          "id": "promo_002",
+          "title": "2=3",
+          "description": "При покупке двух товаров третий в подарок",
+          "badge": "Акция",
+          "expires_at": null
+        },
+        "is_favorite": true,
+        "is_new": false,
+        "tags": ["зоотовары", "груминг", "зоогостиница"],
+        "features": ["Груминг-салон", "Зоогостиница", "Бесплатная парковка"]
+      }
+    ],
+    "pagination": {
+      "total": 47,
+      "limit": 10,
+      "offset": 0,
+      "next_offset": 10,
+      "previous_offset": null,
+      "has_next": true,
+      "has_previous": false
+    },
+    "filters": {
+      "applied": {
+        "city": "moscow",
+        "category": null
+      },
+      "available_cities": [
+        { "id": "moscow", "name": "Москва", "count": 24 },
+        { "id": "spb", "name": "Санкт-Петербург", "count": 15 },
+        { "id": "ekb", "name": "Екатеринбург", "count": 8 }
+      ],
+      "available_categories": [
+        { "id": "cat_01", "name": "Зоотовары", "count": 32, "icon_url": "..." },
+        { "id": "cat_02", "name": "Ветеринарные аптеки", "count": 12, "icon_url": "..." },
+        { "id": "cat_03", "name": "Груминг-салоны", "count": 3, "icon_url": "..." }
+      ]
+    }
+  },
+  "meta": {
+    "request_id": "req_abc123def456",
+    "timestamp": "2026-02-17T10:30:00Z",
+    "response_time_ms": 145,
+    "api_version": "v1"
+  }
+}
